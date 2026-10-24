@@ -6,7 +6,9 @@
   Most of the time, I leave pony.town running in the background while I do something else, so PLEASE PLEASE PLEASE if you want to speak to me /whisper!!
 
 
-<p align="center"><img width="448" height="396" alt="hewasforcedtoeatcement" src="https://github.com/user-attachments/assets/840732ff-0594-4422-80b7-abf3a24e3c1f" />
+<p align="center"><img width="426" height="585" alt="sonicoglitter" src="https://github.com/user-attachments/assets/08666ba5-3500-47f1-8bcd-24b78265fe1f" />
+
+
 
 
 

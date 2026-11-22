@@ -1,8 +1,7 @@
   ### Hellooo!! Welcome to my profile, my dearest pony.town player!! 
 Enjoyer of many medias! I use all of the characters i love as ponies to sit around near the Bakery <img width="40" height="40" alt="YUM" src="https://github.com/user-attachments/assets/97a99355-c268-4760-8a1b-cba17dc3effd" />
 
-
-  Most of the time, I leave pony.town running in the background while I do something else, so PLEASE PLEASE PLEASE if you want to speak to me /whisper!!
+ Most of the time, I leave pony.town running in the background while I do something else, so PLEASE PLEASE PLEASE if you want to speak to me /whisper!!
 
 
 <p align="center"><img width="426" height="585" alt="sonicoglitter" src="https://github.com/user-attachments/assets/08666ba5-3500-47f1-8bcd-24b78265fe1f" />
